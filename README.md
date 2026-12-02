@@ -7,8 +7,8 @@
 ## 🌐 Where to find me
 
 <p align="left">
-  <a href="https://github.com/matheusribeiro--dev06">
-    <img src="https://img.shields.io/badge/GitHub-matheusribeiro-dev06-181717?style=for-the-badge&logo=github" />
+  <a href="https://github.com/matheusribeiro-dev06">
+    <img src="https://img.shields.io/badge/GitHub-matheusribeiro--dev06-181717?style=for-the-badge&logo=github" />
   </a>
 
 ---
