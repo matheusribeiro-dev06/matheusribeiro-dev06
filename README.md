@@ -1,26 +1,33 @@
 # Hi 👋, I'm Matheus Ribeiro
 
-🚀 **I am a computer science student, I study Python and software development, with a focus on AI and machine learning.**  
+🚀 Computer Science student studying Python and software development, with a focus on **Cybersecurity, Artificial Intelligence and Machine Learning**.
 
 ---
 
 ## 🌐 Where to find me
 
-<p align="left">
-  <a href="https://github.com/matheusribeiro-dev06">
-    <img src="https://img.shields.io/badge/GitHub-matheusribeiro--dev06-181717?style=for-the-badge&logo=github" />
-  </a>
+- [LinkedIn](https://www.linkedin.com/in/matheus-ribeiro-465a1a453)
+- [GitHub](https://github.com/matheusribeiro-dev06)
 
 ---
 
-## 🧠 What I do
+## 🧠 What I'm studying
 
--   👨🏻‍💻 Websites and online stores
--   🤖 Projects with machine learning
+- Python and programming logic
+- Cybersecurity fundamentals
+- Machine Learning (text classification)
+- CS50 (Harvard), in progress
 
 ---
 
+## 💻 Projects
 
-⭐ If you like my work, consider starring a repository  
-🤝 Always open to collaborations, partnerships, and cool ideas
+- [**Spam Detector**](https://github.com/matheusribeiro-dev06/meu-detector): classifies Portuguese messages as spam or not spam, a first step toward detecting scams and phishing. Python, scikit-learn, TF-IDF and Naive Bayes.
+- [**Expense Organizer**](https://github.com/matheusribeiro-dev06/organizador-de-gastos): reads a CSV file of expenses and shows the total per category. Python.
 
+---
+
+## 🎯 Goal
+
+To land my first internship in tech.
+🤝 Always happy to learn from and share ideas with people in the field.
