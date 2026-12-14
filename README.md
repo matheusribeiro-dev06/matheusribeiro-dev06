@@ -1,6 +1,6 @@
 # Hi 👋, I'm Matheus Ribeiro
 
-🚀 Computer Science student studying Python and software development, with a focus on **Cybersecurity, Artificial Intelligence and Machine Learning**.
+🚀 Computer Science student studying Python and software development, with a focus on **Cybersecurity**.
 
 ---
 
@@ -15,7 +15,7 @@
 
 - Python and programming logic
 - Cybersecurity fundamentals
-- Machine Learning (text classification)
+- Software Development
 - CS50 (Harvard), in progress
 
 ---
